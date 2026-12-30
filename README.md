@@ -1,14 +1,45 @@
-<h1 align="center">Hi 👋, I'm Ckang3D</h1>
-<h3 align="center">A front-end amateur doing 3D rendering.</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ckang2021&label=Profile%20views&color=0e75b6&style=flat" alt="ckang2021" /> </p>
-
-<p align="left"> <a href="https://twitter.com/ckang2021" target="blank"><img src="https://img.shields.io/twitter/follow/ckang2021?logo=twitter&style=for-the-badge" alt="ckang2021" /></a> </p>
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/ckang2021" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="ckang2021" height="30" width="40" /></a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+    <img alt="Ckang3D — 3D Pipeline, Blender Add-ons &amp; Python" src="./assets/banner-dark.svg" width="100%" />
+  </picture>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="hexo.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/hexoio/hexoio-icon.svg" alt="hexo" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://nuxtjs.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/nuxtjs/nuxtjs-icon.svg" alt="nuxtjs" width="40" height="40"/> </a> <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+<br />
+
+### Focus
+
+- **Blender Add-ons & Python Tooling** — Building `bpy` utilities for character rigging, outfit/mask workflows, mesh cleanup, and scene optimization.
+- **3D Rendering & Asset Pipelines** — Streamlining character, shader, and material workflows across Blender and real-time / offline engines.
+- **Open-Source Contributions** — Contributing bug fixes, performance improvements, and workflow refinements to community Blender add-ons.
+
+---
+
+### Core Stack
+
+<p>
+  <img src="https://img.shields.io/badge/Blender-161B22?style=for-the-badge&amp;logo=blender&amp;logoColor=E87D0D" alt="Blender" />
+  <img src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&amp;logo=python&amp;logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/Unreal_Engine-161B22?style=for-the-badge&amp;logo=unrealengine&amp;logoColor=FFFFFF" alt="Unreal Engine" />
+  <img src="https://img.shields.io/badge/Git-161B22?style=for-the-badge&amp;logo=git&amp;logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/TypeScript-161B22?style=for-the-badge&amp;logo=typescript&amp;logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Vue.js-161B22?style=for-the-badge&amp;logo=vuedotjs&amp;logoColor=4FC08D" alt="Vue.js" />
+  <img src="https://img.shields.io/badge/Nuxt-161B22?style=for-the-badge&amp;logo=nuxt&amp;logoColor=00DC82" alt="Nuxt" />
+  <img src="https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=5FA04E" alt="Node.js" />
+</p>
+
+---
+
+### Open-Source Contributions
+
+| Project | Highlights |
+| :--- | :--- |
+| **[Mustard2/MustardUI](https://github.com/Mustard2/MustardUI)** | Recursive outfit visibility &amp; shared Mask sibling checks ([#364](https://github.com/Mustard2/MustardUI/pull/364)) · Hair switcher restore fix ([#362](https://github.com/Mustard2/MustardUI/pull/362)) · `VERTEX_WEIGHT_MIX` SmartCheck auto-setup ([#358](https://github.com/Mustard2/MustardUI/pull/358)) · Mask modifier matching &amp; Version Date formatting ([#290](https://github.com/Mustard2/MustardUI/pull/290)) |
+| **[Mustard2/MustardSimplify](https://github.com/Mustard2/MustardSimplify)** | Eliminated redundant Shape Key processing on shared/linked mesh data ([#53](https://github.com/Mustard2/MustardSimplify/pull/53)) |
+
+---
+
+<p align="center">
+  <sub>Crafting cleaner 3D workflows, one script at a time.</sub>
+</p>
